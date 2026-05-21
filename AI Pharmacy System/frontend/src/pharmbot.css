@@ -1,0 +1,113 @@
+.pharmbot-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 32px 24px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+}
+
+.pharmbot-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.pharmbot-title {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.pharmbot-select {
+  margin-left: auto;
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.pharmbot-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.pharmbot-tab {
+  padding: 7px 22px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #f3f4f6;
+  font-weight: 500;
+  color: #2563eb;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.pharmbot-tab.active {
+  background: #2563eb;
+  color: #fff;
+}
+
+.pharmbot-chatbox {
+  min-height: 320px;
+  background: #f9fafb;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
+  overflow-y: auto;
+}
+
+.pharmbot-message {
+  margin-bottom: 10px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  max-width: 80%;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.pharmbot-message.user {
+  background: #2563eb;
+  color: #fff;
+  margin-left: auto;
+}
+.pharmbot-message.bot {
+  background: #fff;
+  color: #222;
+  border: 1px solid #e5e7eb;
+  margin-right: auto;
+}
+
+.pharmbot-quick {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.pharmbot-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.pharmbot-input {
+  flex: 1;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 1rem;
+}
+
+.pharmbot-send {
+  padding: 8px 18px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.pharmbot-send:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+}
